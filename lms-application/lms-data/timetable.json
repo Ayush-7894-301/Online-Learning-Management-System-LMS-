@@ -1,0 +1,41 @@
+[ {
+  "id" : 1,
+  "courseId" : 1,
+  "courseTitle" : null,
+  "dayOfWeek" : "Monday",
+  "startTime" : "09:00",
+  "endTime" : "10:30",
+  "room" : "Room 101"
+}, {
+  "id" : 2,
+  "courseId" : 1,
+  "courseTitle" : null,
+  "dayOfWeek" : "Wednesday",
+  "startTime" : "09:00",
+  "endTime" : "10:30",
+  "room" : "Room 101"
+}, {
+  "id" : 3,
+  "courseId" : 2,
+  "courseTitle" : null,
+  "dayOfWeek" : "Tuesday",
+  "startTime" : "11:00",
+  "endTime" : "12:30",
+  "room" : "Room 202"
+}, {
+  "id" : 4,
+  "courseId" : 2,
+  "courseTitle" : null,
+  "dayOfWeek" : "Thursday",
+  "startTime" : "11:00",
+  "endTime" : "12:30",
+  "room" : "Room 202"
+}, {
+  "id" : 5,
+  "courseId" : 3,
+  "courseTitle" : null,
+  "dayOfWeek" : "Friday",
+  "startTime" : "14:00",
+  "endTime" : "15:30",
+  "room" : "Lab 301"
+} ]

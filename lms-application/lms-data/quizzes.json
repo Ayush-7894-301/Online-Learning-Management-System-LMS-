@@ -1,0 +1,13 @@
+[ {
+  "id" : 1,
+  "courseId" : 1,
+  "title" : "HTML & CSS Basics",
+  "questions" : [ "What does HTML stand for?", "What is the box model in CSS?", "Explain flexbox." ],
+  "totalMarks" : 30
+}, {
+  "id" : 2,
+  "courseId" : 2,
+  "title" : "Array Concepts",
+  "questions" : [ "What is time complexity?", "Explain Big O notation.", "What is a dynamic array?" ],
+  "totalMarks" : 25
+} ]

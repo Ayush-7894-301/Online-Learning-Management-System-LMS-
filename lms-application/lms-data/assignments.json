@@ -1,0 +1,36 @@
+[ {
+  "id" : 1,
+  "courseId" : 1,
+  "title" : "Build a Portfolio Website",
+  "description" : "Create a personal portfolio using HTML, CSS, and JavaScript",
+  "dueDate" : "2025-12-20",
+  "submissions" : [ ]
+}, {
+  "id" : 2,
+  "courseId" : 1,
+  "title" : "JavaScript Calculator",
+  "description" : "Build a functional calculator using JavaScript",
+  "dueDate" : "2025-12-25",
+  "submissions" : [ ]
+}, {
+  "id" : 3,
+  "courseId" : 2,
+  "title" : "Array Manipulation",
+  "description" : "Solve 10 array problems from the problem set",
+  "dueDate" : "2025-12-22",
+  "submissions" : [ ]
+}, {
+  "id" : 4,
+  "courseId" : 3,
+  "title" : "Database Design",
+  "description" : "Design a database schema for an e-commerce platform",
+  "dueDate" : "2025-12-28",
+  "submissions" : [ ]
+}, {
+  "id" : 5,
+  "courseId" : 2,
+  "title" : "linkedlist",
+  "description" : "a good topic",
+  "dueDate" : "2025-11-26",
+  "submissions" : [ ]
+} ]

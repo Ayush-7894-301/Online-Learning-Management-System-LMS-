@@ -1,0 +1,25 @@
+[ {
+  "id" : 1,
+  "title" : "Web Development",
+  "description" : "Learn HTML, CSS, and JavaScript",
+  "syllabus" : "Module 1: HTML Basics\nModule 2: CSS Styling\nModule 3: JavaScript Fundamentals",
+  "instructorId" : 2,
+  "students" : [ 3, 4 ],
+  "progress" : 65
+}, {
+  "id" : 2,
+  "title" : "Data Structures",
+  "description" : "Master algorithms and data structures",
+  "syllabus" : "Module 1: Arrays\nModule 2: Linked Lists\nModule 3: Trees and Graphs",
+  "instructorId" : 2,
+  "students" : [ 3 ],
+  "progress" : 45
+}, {
+  "id" : 3,
+  "title" : "Database Management",
+  "description" : "SQL and NoSQL databases",
+  "syllabus" : "Module 1: SQL Basics\nModule 2: Advanced Queries\nModule 3: NoSQL Introduction",
+  "instructorId" : 2,
+  "students" : [ 4 ],
+  "progress" : 30
+} ]

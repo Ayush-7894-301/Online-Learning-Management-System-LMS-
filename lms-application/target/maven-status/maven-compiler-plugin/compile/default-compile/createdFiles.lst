@@ -1,0 +1,12 @@
+com\lms\application\model\User.class
+com\lms\application\model\TimetableEntry.class
+com\lms\application\model\Assignment.class
+com\lms\application\controller\LmsController.class
+com\lms\application\LmsApplication$1.class
+com\lms\application\model\Analytics.class
+com\lms\application\model\AttendanceRecord.class
+com\lms\application\model\Course.class
+com\lms\application\LmsApplication.class
+com\lms\application\model\Submission.class
+com\lms\application\model\Quiz.class
+com\lms\application\storage\DataStore.class
